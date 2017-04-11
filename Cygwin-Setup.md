@@ -26,4 +26,41 @@
 [![](http://i.imgur.com/ayFopGzm.png)](http://i.imgur.com/ayFopGz.png)
 [![](http://i.imgur.com/C6J81Nom.png)](http://i.imgur.com/C6J81No.png)
 
-### 5. Start cygwin up and you should have the minimal *nix environment to [run from source](Run-from-source).
+### 5. Start cygwin up and install LÖVE:
+
+```bash
+$ mkdir bin && cd bin
+
+$ wget https://bitbucket.org/rude/love/downloads/love-0.10.2-win32.zip
+--2017-04-11 11:42:21--  https://bitbucket.org/rude/love/downloads/love-0.10.2-win32.zip
+[... snip ...]
+Length: 2744002 (2.6M) [application/zip]
+Saving to: ‘love-0.10.2-win32.zip’
+
+love-0.10.2-win32.zip        100%[=============================================>]   2.62M  1.87MB/s    in 1.4s
+
+2017-04-11 11:42:23 (1.87 MB/s) - ‘love-0.10.2-win32.zip’ saved [2744002/2744002]
+
+$ unzip love-0.10.2-win32.zip
+Archive:  love-0.10.2-win32.zip
+  inflating: love-0.10.2-win32/changes.txt
+  inflating: love-0.10.2-win32/game.ico
+  inflating: love-0.10.2-win32/license.txt
+  inflating: love-0.10.2-win32/love.dll
+  inflating: love-0.10.2-win32/love.exe
+  inflating: love-0.10.2-win32/love.ico
+  inflating: love-0.10.2-win32/lovec.exe
+  inflating: love-0.10.2-win32/lua51.dll
+  inflating: love-0.10.2-win32/mpg123.dll
+  inflating: love-0.10.2-win32/msvcp120.dll
+  inflating: love-0.10.2-win32/msvcr120.dll
+  inflating: love-0.10.2-win32/OpenAL32.dll
+  inflating: love-0.10.2-win32/readme.txt
+  inflating: love-0.10.2-win32/SDL2.dll
+
+$ ln -s ~/love/love-0.10.2-win64/love.exe /usr/bin/love
+
+$ love --version
+LOVE 0.10.2 (Super Toast)
+```
+# 6. You should have the minimal *nix environment to [run from source](Run-from-source).
