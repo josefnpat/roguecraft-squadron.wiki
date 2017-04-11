@@ -3,7 +3,7 @@
 * [Windows with Cygwin](Cygwin-Setup)
 * Ubuntu Linux: `apt-get love install build-essential unzip git imagemagick wget zip tar`
 
-### 1. Clone the repo:
+### 1. Clone the repo (in either Cygwin or *nix/Linux):
 
 ```bash
 $ git clone https://github.com/josefnpat/roguecraft-squadron.git
