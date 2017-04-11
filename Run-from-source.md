@@ -1,7 +1,7 @@
 ### 0. Set up your *nix environment.
 
 * [Windows with Cygwin](Cygwin-Setup)
-* *nix: `apt-get love install build-essential unzip git imagemagick wget zip tar`
+* Ubuntu Linux: `apt-get love install build-essential unzip git imagemagick wget zip tar`
 
 ### 1. Clone the repo:
 
