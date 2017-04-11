@@ -29,7 +29,7 @@
 ### 5. Start cygwin up and install LÖVE:
 
 ```bash
-$ mkdir bin && cd bin
+$ mkdir love && cd love
 
 $ wget https://bitbucket.org/rude/love/downloads/love-0.10.2-win32.zip
 --2017-04-11 11:42:21--  https://bitbucket.org/rude/love/downloads/love-0.10.2-win32.zip
