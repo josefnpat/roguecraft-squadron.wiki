@@ -10,12 +10,13 @@
 
 # 3. Select `Bin?` packages:
 
-  * unzip
-  * git
-  * imagemagick
-  * wget
-  * zip (should be installed already)
-  * tar (should be installed already)
+  * `make`
+  * `unzip`
+  * `git`
+  * `imagemagick`
+  * `wget`
+  * `zip` (should be installed already)
+  * `tar` (should be installed already)
 
 ![](http://i.imgur.com/fliJeTQ.png)
 
@@ -25,5 +26,4 @@
 [![](http://i.imgur.com/ayFopGzm.png)](http://i.imgur.com/ayFopGz.png)
 [![](http://i.imgur.com/C6J81Nom.png)](http://i.imgur.com/C6J81No.png)
 
-# 5. Start cygwin up and you should have the minimal *nix environment to build the game.
-
+# 5. Start cygwin up and you should have the minimal *nix environment to [run from source](Run-from-source).
