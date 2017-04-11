@@ -6,7 +6,7 @@
 ### 1. Clone the repo:
 
 ```bash
-$ git clone https://github.com/josefnpat/roguecraft-squadron.git
+$ git clone https://github.com/josefnpat/roguecraft-squadron.git
 Cloning into 'roguecraft-squadron'...
 remote: Counting objects: 2566, done.
 remote: Compressing objects: 100% (322/322), done.
