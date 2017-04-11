@@ -19,7 +19,7 @@ Checking connectivity... done.
 ### 2. Build the LÖVE dependencies:
 
 ```bash
-$ make deps
+$ cd roguecraft-squadron && make deps
 [ ... snip ... ]
 ```
 
