@@ -1,9 +1,9 @@
-# 0. Set up your *nix environment.
+### 0. Set up your *nix environment.
 
 * [Windows with Cygwin](Cygwin-Setup)
 * *nix: `apt-get install build-essential unzip git imagemagick wget zip tar`
 
-# 1. Clone the repo:
+### 1. Clone the repo:
 
 ```bash
 $ git clone https://github.com/josefnpat/roguecraft-squadron.git
@@ -16,14 +16,14 @@ Resolving deltas: 100% (1677/1677), done.
 Checking connectivity... done.
 ```
 
-# 2. Build the LÖVE dependencies:
+### 2. Build the LÖVE dependencies:
 
 ```bash
 $ make deps
 [ ... snip ... ]
 ```
 
-# 3. Run RCS:
+### 3. Run RCS:
 
 ```bash
 $ make run loveargs="nocheck"
