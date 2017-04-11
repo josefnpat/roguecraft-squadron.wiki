@@ -24,7 +24,7 @@ $ cd roguecraft-squadron
 $ make deps
 [ ... snip ... ]
 ```
-! use _make love_ if this step does not apply.
+! Use _make love_ if this step does not apply.
 
 ### 3. Run RCS:
 
