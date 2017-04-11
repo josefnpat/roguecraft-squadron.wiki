@@ -14,12 +14,14 @@ remote: Total 2566 (delta 205), reused 0 (delta 0), pack-reused 2244
 Receiving objects: 100% (2566/2566), 112.19 MiB | 2.62 MiB/s, done.
 Resolving deltas: 100% (1677/1677), done.
 Checking connectivity... done.
+
+$ cd roguecraft-squadron
 ```
 
 ### 2. Build the LÖVE dependencies:
 
 ```bash
-$ cd roguecraft-squadron && make deps
+$ make deps
 [ ... snip ... ]
 ```
 
