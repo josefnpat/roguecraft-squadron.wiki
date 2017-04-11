@@ -63,4 +63,4 @@ $ ln -s ~/love/love-0.10.2-win64/love.exe /usr/bin/love
 $ love --version
 LOVE 0.10.2 (Super Toast)
 ```
-# 6. You should have the minimal *nix environment to [run from source](Run-from-source).
+### 6. You should now have the minimal *nix environment to [run from source](Run-from-source).
