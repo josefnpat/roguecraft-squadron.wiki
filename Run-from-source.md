@@ -3,6 +3,12 @@
 * [Windows with Cygwin](Cygwin-Setup)
 * Ubuntu Linux: `apt-get love install build-essential unzip git imagemagick wget zip tar`
 
+If you don't have `love` in your path, or you want to configure any other variables in the `Makefile` you can use the untracked `Makefile.config` file. E.g. to change your `LOVE` path to a default windows install;
+
+```makefile
+LOVE=/cygdrive/c/Program Files/LOVE/love.exe
+```
+
 ### 1. Clone the repo (in either Cygwin or *nix/Linux):
 
 ```bash
