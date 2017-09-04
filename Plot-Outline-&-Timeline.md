@@ -1,10 +1,10 @@
 # Ship breakup 
 The ship comes to a slow gassy stop and a small explosion goes off in the back. The ship AI wakes up the crew and tells them of the news that it's broken down and needs repair. The captain is upset up of course, but asks what can be down. The AI explains it needs a part, and highlights the location on the radar. The ship AI explains it has enough resources to make it there, but it's autopilot no longer is functional. _The captain will need to control the ship and reclaim the part using the radar._
 
-#Abandoned Enemies
+# Abandoned Enemies
 The part is located off at an abandoned camp station, scrap and parts are scattered about. As the ship gets closer two enemy's spring out from the rubble and the captain orders it's drone fighters to go out and defend the ship. A small battle ensures with the enemy's quickly defeated.
 
-#Part Makeup
+# Part Makeup
 After the part is reclaimed, the head engineer reports it fits like a gem and the ship can _"autopilot"_ correctly now, just set out a course and the ship is good to go. He also reports this scrap around here can be used to repair more of the ship. The captain is delighted and sets it to the last set destination Earth. The AI reports it can't locate the destination in it's database. The captain is upset again asking why it's not finding the location of that planet. The ship is not sure, only that that planet no longer seems to be there. The Captain's Assistant suggests they search for any nearby city planets for more information. 
 
 #City Search
