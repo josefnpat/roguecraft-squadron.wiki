@@ -1,3 +1,21 @@
+# Outline
+1. Crew checks up ship
+2. Search for part with radar
+3. Defeat stray aliens
+4. Look for city
+5. Defeat more aliens
+6. Super aliens appear
+7. Defeat aliens/defend city
+8. Merchant Ship unlocked
+9. Ally ships added (maybe co-op?)
+10. Look for keys & gates
+11. Escape from alien army
+12. Find alien weakness
+13. Fight alien army
+14. Jump home
+15. Find aliens there & defeat them
+16. Find cloned Earth
+
 ### Ship breakup 
 The ship comes to a slow gassy stop and a small explosion goes off in the back. The ship AI wakes up the crew and tells them of the news that it's broken down and needs repair. The captain is upset up of course, but asks what can be down. The AI explains it needs a part, and highlights the location on the radar. The ship AI explains it has enough resources to make it there, but it's autopilot no longer is functional. _The captain will need to control the ship and reclaim the part using the radar._
 
