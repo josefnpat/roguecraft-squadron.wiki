@@ -29,16 +29,22 @@ The Captain does not see the part, the AI explains it's trapped under the scrap 
 ### City Search / find guide
 The ship uses the radar to search for city planets nearby, _ones marked safe of course_, and marks them on the map. The player will need to see if those planets hold a guide or a better database they can draw from to find out why the destination seems off. Once setting off the Captain will discover a lot of alien infested planets and upon killing one or two batches will ask the AI why so many planets are filled with this thing. The AI is not sure, even planets marked abandoned have these swarms hanging around, and they don't always appear on radar.
 The next planet has a guide who tells you they lost contact with Earth long ago. He is not sure what became of it, but suspects these alien pests might have something to do with it. These pests have chewed up a lot of signal stations and communication has been down in many pockets, going to visit some of these stations would probably give you a clue. 
-**more battling, and a chance to interact with local civilizations. **
+**More battling, and a chance to interact with local civilizations, hear strange stories.**
 
 ### You are being Followed / Defeat more aliens
 
 After leaving that city your radar picks up a station being attacked, the station crew send out a signal for help. If you go towards that point you'll find it becomes dim, the station goes out, and so does a lot of your equipment that uses that signal. _Screen gets darker._ Your second in command says sometimes does not feel right about this area and to take extra caution. As you travel further into the dark, your radar starts to pick up weak signals behind you, but they come and go. Suddenly your ship runs into a pack of them darting out from the dark. You prepare for battle.
-**more battling, understand radar is related to signal stations and support**
+**More battling, understand radar is related to signal stations, ship vision and support**
 
 ### Are they stronger? / Super aliens
 
-After you defeat the pack your guide points out these one were stronger than the ones he encountered before, he wonders how the swarm has been growing so quickly and bets even stronger ones are out there. A deckhand Timtom brings back some scum those aliens left behind, despite it being disconnected from the body, it still seems alive pulsing now and then. The second in command wonders what these things are to survive like this. As the ship continues, it catches an alert signal, someone is asking for help.
+After you defeat the pack, your guide points out these one were stronger than the ones he encountered before, he wonders how the swarm has been growing so quickly and bets even stronger ones are out there. A deckhand Timtom brings back some scum those aliens left behind, despite it being disconnected from the body, it still seems alive pulsing now and then. The second in command wonders what these things are to survive like this. As the ship continues, it catches an alert signal, someone is asking for help.
+**New enemy types start to appear**
+
+### City Savior / Defend the city
+
+As you approach the weak signal you see a large clump of enemies appear heading towards a capital planet, you send in your ships. You have to draw them away before they crush the city. 
+ 
 
   
 
