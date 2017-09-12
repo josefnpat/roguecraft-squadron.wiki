@@ -43,7 +43,7 @@ After you defeat the pack, your guide points out these one were stronger than th
 
 ### City Savior / Defend the city
 
-As you approach the weak signal you see a large clump of enemies appear heading towards a capital planet, you send in your ships. You have to draw them away before they crush the city. 
+As you approach the weak signal you see a large clump of enemies appear heading towards a capital planet, you send in your ships. You have to draw them away before they crush the city. After the enemy has been defeated and the city saved, the city will thank you with new ally ships and some data about Earth. **Ally Ships unlocked** 
  
 
   
