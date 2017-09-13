@@ -60,7 +60,7 @@ Locate planets that have keys and ask what for them, almost all are happy to giv
 After searching for the keys and getting through a few jump gates you will stumble upon a nest of aliens, they destroy the gate and you will need to find another gate in the level to progress and run for it. Stay Alive! **Escape alien nest**
 
 ### Capture Alien Secrets in Fractal Field
-After escaping the aliens you find yourself in a dense cloudy fractal field, among this field you discover a few stray paralyzed enemy ships apparently they cannot take this sort of environment. You then realize you need to draw the whole army out into this field. You need to return to the nest and get as many as you can to follow you back here. ** Boss fight in fractal field ** 
+After escaping the aliens you find yourself in a dense cloudy fractal field, among this field you discover a few stray paralyzed enemy ships apparently they cannot take this sort of environment. You then realize you need to draw the whole army out into this field. You need to return to the nest and get as many as you can to follow you back here. **Boss fight in fractal field** 
 
 ### Jump Home
 With the defeat of the alien army you find the nest cleared out and a gate broken in the center. The radar picks up the faint signal of an old Earth. You repair the gate and jump home. Jumping home you find the sector to have that old solar system feel, you find planets your ancestors once thought untouchable, and weave your way back to the soft spot where Earth once stood. Your radar was correct, no planet remains. Despair raises up in your crew mates, as everyone is shocked by the truth it no longer remains. **Look for earth**
