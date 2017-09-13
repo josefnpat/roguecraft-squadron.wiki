@@ -73,7 +73,7 @@ When the final blow is dealt and the enemy glitches out into the fractal field, 
 
 At this pop, we also see elsewhere, the aliens reunited with their correct dimension, the fractal field looped out into a grim space where the nest slowly regrows, now back in it's proper space. 
 
-  
+**The End... ** 
 
 
 
