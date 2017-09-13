@@ -16,7 +16,7 @@
 13. Fight alien army
 14. Jump home
 15. Find aliens following you there and defeat them
-16. Find cloned Earth and new home. Victory.
+16. Find cloned Earth and new home. _Victory_.
 
 ### Crew Checkup / Radar skills
 The ship comes to a slow gassy stop and a small explosion goes off in the back, and the screen goes black. The ship AI wakes up the crew and tells them of the news that it's broken down and needs repair. The captain is upset up of course, but asks what can be down. The AI explains it needs a part, and highlights the location on the radar, it does not have enough system support to power it's autopilot, but it has enough power if you can drive it there. The screen lights up, and the ship is seen. The ship AI explains once more it has enough resources to make it there, but it's autopilot no longer is functional. _The Captain will need to focus on their ship and direct it towards the marker on the radar_ **Practice radar, camera controls and controlling one ship**
