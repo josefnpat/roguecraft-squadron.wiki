@@ -15,7 +15,7 @@
   * `git`
   * `imagemagick`
   * `wget`
-  * `zip` (should be installed already)
+  * `zip`
   * `tar` (should be installed already)
 
 ![](http://i.imgur.com/fliJeTQ.png)
