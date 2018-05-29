@@ -1,6 +1,6 @@
 1. Download setup-x86_64.exe 
 2. Rename it to setup.exe
-3. Make and run rcs_cygwin_setup.bat after putting the following in it:
+3. Copy code below into bat file named rcs_cygwin_setup.bat then double click the bat file to run installer.
 
 ```bat
 @ECHO OFF
