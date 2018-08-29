@@ -63,4 +63,8 @@ $ ln -s ~/love/love-0.10.2-win64/love.exe /usr/bin/love
 $ love --version
 LOVE 0.10.2 (Super Toast)
 ```
+
+$ cygcheck -c
+will show you what packages are installed - good for double checking.
+
 ### 6. You should now have the minimal *nix environment to [run from source](Run-from-source).
