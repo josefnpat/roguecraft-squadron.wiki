@@ -1,7 +1,7 @@
 # Current game resolution
 1280 x 750
 
-## ## UI
+## UI
 Buttons at generally 64x64
 Long buttons are at 64x 128
 
