@@ -64,4 +64,4 @@ While levels are not specifically filled with rooms and corridors, RCS does have
 
 ### Numbers (Pass TBD)
 
-Numbers currently are not shown to the player, but is planned in https://github.com/josefnpat/roguecraft-squadron/issues/491
+Numbers currently are shown to the player by hovering over the related build object button.
