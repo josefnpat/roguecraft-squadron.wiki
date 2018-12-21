@@ -62,6 +62,6 @@ RCS is not an ASCII display game.
 
 While levels are not specifically filled with rooms and corridors, RCS does have levels that contains content.
 
-### Numbers (Pass TBD)
+### Numbers (Pass)
 
 Numbers currently are shown to the player by hovering over the related build object button.
