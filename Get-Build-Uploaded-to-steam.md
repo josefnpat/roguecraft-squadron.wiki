@@ -6,6 +6,20 @@ https://partner.steamgames.com/doc/sdk
 
 Download link is in the middle of the page. Yep, looks like all the other links.
 
+Yes the GUI tools are zipped in the tools folder. Yes, you'll need to continue to unzip folders. Yes despite the GUI tools being made for people can can't follow their awful manual, it still has no directions on how to use it besides the readme.
+
+And yes, they didn't bring up on their own page they have a GUI tool.
+
+Yes, the readme directions say to run the GUI, close it, change the paths, run it again, login in then start uploading.
+
+step 1 - "set the SDK ContentBuilder path to the ContentBuilder path in the SDK you are currently targeting." - what?
+
+set sdk c path to c path in the SDK...... How or what does that mean? 
+
+
+
+
+
 
 
 
