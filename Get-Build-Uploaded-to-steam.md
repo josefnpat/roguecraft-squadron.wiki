@@ -18,6 +18,22 @@ set sdk c path to c path in the SDK...... How or what does that mean? ...?
 
 The contentbuilder is already in the sdk\tools\folder ?
 
+... Maybe they mean Move the content builder folder out of the tools folder and into just the SDK folder.
+
+Okay onto step 2.
+
+Get APP ID- This is my best guess.
+
+Okay. Go to https://partner.steamgames.com/apps/config/
+
+click on Steamworks admin not app admin.
+
+
+
+
+
+
+
 
 
 
