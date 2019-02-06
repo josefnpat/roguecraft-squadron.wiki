@@ -28,6 +28,9 @@ Okay. Go to https://partner.steamgames.com/apps/config/
 
 click on Steamworks admin not app admin.
 
+From there click on Depots. You'll need depots to upload each build. Each build gets its own depot.
+
+I created a new depot and called it base.
 
 
 
