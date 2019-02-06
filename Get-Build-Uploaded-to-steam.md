@@ -18,17 +18,17 @@ set sdk c path to c path in the SDK...... How or what does that mean? ...?
 
 The contentbuilder is already in the sdk\tools\folder ?
 
-... Maybe they mean Move the content builder folder out of the tools folder and into just the SDK folder.
+... __Maybe they mean Move the content builder folder out of the tools folder and into just the SDK folder__?
 
 Okay onto step 2.
 
-login in.
+login in. Is there a way to see you have logged in? **No**. Hope you typed it right.
 
 Okay, step 3.
 
 Get APP ID- This is my best guess, use your steam page number, granted your default app number is different.
 
-....
+Okay step 4
 
 Okay. Go to https://partner.steamgames.com/apps/config/
 
@@ -39,6 +39,10 @@ From there click on Depots. You'll need depots to upload each build. Each build 
 I created a new depot and called it base. Make sure you hit save, so it saves you made a depot. I made the mistake of not saving earlier, lost my depot.
 
 I think from here you use this depot ID.
+
+So add a new depot ID in the GUI and copy the depot ID you just made.
+
+
 
 
 
