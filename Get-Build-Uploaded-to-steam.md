@@ -22,7 +22,13 @@ The contentbuilder is already in the sdk\tools\folder ?
 
 Okay onto step 2.
 
-Get APP ID- This is my best guess.
+login in.
+
+Okay, step 3.
+
+Get APP ID- This is my best guess, use your steam page number, granted your default app number is different.
+
+....
 
 Okay. Go to https://partner.steamgames.com/apps/config/
 
@@ -30,7 +36,9 @@ click on Steamworks admin not app admin.
 
 From there click on Depots. You'll need depots to upload each build. Each build gets its own depot.
 
-I created a new depot and called it base. Make sure you hit save, so it saves you made a depot. I made the mistake of not saving earlier.
+I created a new depot and called it base. Make sure you hit save, so it saves you made a depot. I made the mistake of not saving earlier, lost my depot.
+
+I think from here you use this depot ID.
 
 
 
