@@ -30,7 +30,7 @@ click on Steamworks admin not app admin.
 
 From there click on Depots. You'll need depots to upload each build. Each build gets its own depot.
 
-I created a new depot and called it base. Make sure you hit save, so it saves you made a depot.
+I created a new depot and called it base. Make sure you hit save, so it saves you made a depot. I made the mistake of not saving earlier.
 
 
 
