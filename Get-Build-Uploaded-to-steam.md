@@ -4,6 +4,8 @@ Finally found SDK download link in a tutorial page (because why have a page for 
 
 https://partner.steamgames.com/doc/sdk
 
-Download link is in the middle of the page.
+Download link is in the middle of the page. Yep, looks like all the other links.
+
+
 
 
