@@ -12,9 +12,11 @@ And yes, they didn't bring up on their own page they have a GUI tool.
 
 Yes, the readme directions say to run the GUI, close it, change the paths, run it again, login in then start uploading.
 
-step 1 - "set the SDK ContentBuilder path to the ContentBuilder path in the SDK you are currently targeting." - what?
+step 1 - "1. After running the exe, set the SDK ContentBuilder path to the ContentBuilder path in the SDK you are currently targeting. (e.g. C:\dev\steam\sdk\1.40\tools\ContentBuilder)" - what?
 
-set sdk c path to c path in the SDK...... How or what does that mean? 
+set sdk c path to c path in the SDK...... How or what does that mean? ...?
+
+The contentbuilder is already in the sdk\tools\folder ?
 
 
 
