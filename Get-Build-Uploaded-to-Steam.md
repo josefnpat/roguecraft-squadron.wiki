@@ -44,6 +44,7 @@ So add a new depot ID in the GUI and copy the depot ID you just made.
 
 The last mystery question is what is the build path?
 
+Oh and don't forget to set the SDK path to the content folder, I'd recommend copying and pasting it.
 
 
 
