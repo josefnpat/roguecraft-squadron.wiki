@@ -42,8 +42,7 @@ I think from here you use this depot ID.
 
 So add a new depot ID in the GUI and copy the depot ID you just made.
 
-
-
+The last mystery question is what is the build path?
 
 
 
