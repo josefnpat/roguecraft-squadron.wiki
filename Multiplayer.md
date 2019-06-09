@@ -2,7 +2,7 @@
 
 Notes:
 
-* These docs are for version 1012+
+* These docs are for version 1013+
 * Players must have the save version of the game. Otherwise clients will see `Error: Client and server version do not match.`
 * If you plan on playing WLAN (Internet) you will need to ensure that the server has your port of choice forwarded. [See here for some documentation on how to forward ports](https://portforward.com/).
 * Ensure your firewall settings are not blocking your desired port.
