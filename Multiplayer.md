@@ -42,4 +42,8 @@ Notes:
 
 ![Windows binary](https://i.imgur.com/fymblZB.png)
 
-2. test
+2. Copy the binary to your server. (This demo uses the windows binary)
+3. Install [LÖVE](https://love2d.org/) framework. (Supported versions: LÖVE 0.9.2, LÖVE 0.10.x or LÖVE 11.x)
+    1. `sudo apt-get install love`
+    2. Check your love version with `love --version`
+4. Run `love RogueCraftSquadron.exe --server`
