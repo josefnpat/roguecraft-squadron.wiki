@@ -2,6 +2,7 @@
 
 Notes:
 
+* These docs are for version 1012+
 * Players must have the save version of the game
 
 ## Host
