@@ -4,7 +4,7 @@ Notes:
 
 * These docs are for version 1013+
 * Players must have the save version of the game. Otherwise clients will see `Error: Client and server version do not match.`
-* If you plan on playing WLAN (Internet) you will need to ensure that the server has your port of choice forwarded. [See here for some documentation on how to forward ports](https://portforward.com/).
+* If you plan on playing WAN (Internet) you will need to ensure that the server has your port of choice forwarded. [See here for some documentation on how to forward ports](https://portforward.com/).
 * Ensure your firewall settings are not blocking your desired port.
 * The default port for RogueCraft Squadron is 26000 (Quad Damage!)
 
@@ -19,7 +19,7 @@ Notes:
 1. Select a game mode, and press `Start`
 1. Click on `Click to show IP` button and share this with clients.
     1. If playing on a Local Area Network, share your LAN address.
-    1. If playing across the internet, share your WLAN address.
+    1. If playing across the internet, share your WAN address.
 
 ## Client
 
@@ -30,7 +30,9 @@ Notes:
 1. Choose a server IP Address (Get this from your host), and press `Accept`.
 1. Choose a server port (Get this from your host), and press `Accept`.
 
-# Headless Server Hosting
+# Dedicated Server
+
+RogueCraft Squadron allows you to host a headless server.
 
 Notes:
 
