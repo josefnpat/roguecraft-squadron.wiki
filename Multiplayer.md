@@ -4,6 +4,7 @@ Notes:
 
 * These docs are for version 1012+
 * Players must have the save version of the game
+* If you plan on playing WLAN (Internet) you will need to ensure that the server has your port of choice forwarded. [See here for some documentation on how to forward ports](https://portforward.com/). I suggest port 26000 (Quad Damage!), as that is the default port for RogueCraft Squadron. 
 
 ## Host
 
