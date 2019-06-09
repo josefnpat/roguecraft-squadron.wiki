@@ -31,3 +31,15 @@ Notes:
 1. Choose a server port (Get this from your host), and press `Accept`.
 
 # Headless Server Hosting
+
+Notes:
+
+* These docs are for Ubuntu Linux
+
+## Host
+
+1. Download the windows or linux binary
+
+![Windows binary](https://i.imgur.com/fymblZB.png)
+
+2. test
