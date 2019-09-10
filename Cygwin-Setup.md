@@ -68,3 +68,5 @@ $ cygcheck -c
 will show you what packages are installed - good for double checking.
 
 ### 6. You should now have the minimal *nix environment to [run from source](Run-from-source).
+
+Fixed and updated see [link](https://docs.google.com/document/d/104igiaZupLUfBc_NVqZQpdvbli663CN7t10Z8z2QISE/edit?usp=sharing).
